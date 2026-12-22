@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portfolio of Chaitra Killiketar — BCA student, frontend developer and Generative AI enthusiast.">
+  <meta name="theme-color" content="#111310">
+  <title>Chaitra Killiketar — Developer & AI Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111310'/%3E%3Cpath d='M17 18h25v7H25v14h17v7H17z' fill='%23c8ff00'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- Sticky navigation: restrained glass surface with live local time -->
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Chaitra Killiketar, back to top">
+      <span class="brand-mark">CK</span><span class="brand-path">/ vector_01</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#achievements">Credentials</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <span class="local-clock" id="localClock" aria-label="Local time">--:--:--</span>
+      <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.1A8.5 8.5 0 0 1 9.9 3.5a8.5 8.5 0 1 0 10.6 10.6Z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" hidden>
+    <a href="#about">About <span>01</span></a><a href="#skills">Skills <span>02</span></a><a href="#work">Work <span>03</span></a><a href="#achievements">Credentials <span>04</span></a><a href="#contact">Contact <span>05</span></a>
+    <a class="menu-resume" href="./Chaitra_Killiketar_Resume.pdf" target="_blank" rel="noopener">Open résumé ↗</a>
+  </nav>
+
+  <main id="main">
+    <!-- HERO: oversized identity paired with the signature interactive topology -->
+    <section class="hero shell" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <div class="status-line mono"><span class="status-dot"></span> BCA ’27 · FRONTEND &amp; GENERATIVE AI</div>
+        <h1 id="heroTitle"><span>CHAITRA</span><span>KILLIKETAR<i class="accent-dot">.</i></span></h1>
+        <p class="hero-intro">I build thoughtful web interfaces and explore how AI can make them more useful.</p>
+        <p class="hero-bio">BCA student at Gogte College of Commerce, Belagavi, working across web development, databases and Generative AI.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button button-ghost" href="./Chaitra_Killiketar_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="topology-wrap" id="topologyWrap">
+        <div class="topology-bar mono">
+          <span><i class="live-pip"></i> SKILL TOPOLOGY</span>
+          <span class="topology-tools"><span id="nodeCount">26 NODES</span><button class="motion-toggle" id="graphMotionToggle" type="button" aria-pressed="false">Pause motion</button></span>
+        </div>
+        <div class="graph-stage" id="graphStage">
+          <canvas id="skillCanvas" role="img" aria-label="Interactive constellation of Chaitra's skills. Use the skill buttons below to explore it without the canvas."></canvas>
+          <div class="graph-hud mono"><span>DRAG / HOVER / SELECT</span><span class="coord" id="graphCoord">x:0.00 y:0.00</span></div>
+        </div>
+        <div class="node-inspector" aria-live="polite">
+          <div class="inspector-index mono" id="inspectorIndex">NODE // 01</div>
+          <div>
+            <h2 id="inspectorTitle">JavaScript</h2>
+            <p id="inspectorMeta">Programming · Web Technologies</p>
+          </div>
+          <button class="text-button" id="traceSkill" type="button">Trace connections <span aria-hidden="true">↘</span></button>
+        </div>
+        <div class="graph-skill-strip" id="graphSkillStrip" aria-label="Explore individual skills"></div>
+      </div>
+      <div class="hero-foot mono"><span>SCROLL TO TRAVERSE</span><span>BELAGAVI, KARNATAKA · <span id="localClockFooter">--:--</span> IST</span></div>
+    </section>
+
+    <!-- ABOUT: a concise narrative and verified timeline -->
+    <section class="section shell" id="about" aria-labelledby="aboutTitle">
+      <div class="section-heading">
+        <p class="section-code mono">[ 01 — ORIGIN VECTOR ]</p>
+        <h2 id="aboutTitle">Curious by default.<br><span>Building by practice.</span></h2>
+      </div>
+      <div class="about-layout">
+        <div class="story-block reveal">
+          <p class="story-lead">My path started with commerce, shifted toward code, and now sits between <em>interfaces</em> and <em>intelligence</em>.</p>
+          <p>As a BCA student with an 8.76/10 CGPA, I’m building a foundation in programming, databases and software engineering—while exploring Generative AI, retrieval and vector search. I like work I can see and test: a cart that responds, a screen that helps a student focus, or a model that turns data into a prediction.</p>
+          <div class="currently mono"><span>NOW LEARNING</span> React.js · REST APIs · Data Structures &amp; Algorithms</div>
+        </div>
+        <ol class="timeline" aria-label="Education and experience timeline">
+          <li class="reveal"><div class="timeline-date mono">2021—2023</div><div><h3>Pre-University · Commerce</h3><p>SSS Samiti College of Commerce, Belagavi</p></div></li>
+          <li class="reveal"><div class="timeline-date mono">2024—2027</div><div><h3>Bachelor of Computer Applications</h3><p>Gogte College of Commerce, Belagavi · Affiliated to RCU</p><span class="metric">8.76 <small>/ 10 CGPA</small></span></div></li>
+          <li class="reveal accent-node"><div class="timeline-date mono">1-MONTH INTERNSHIP</div><div><h3>Frontend Development Intern</h3><p>Ultimez Technology · Built and styled web interfaces with HTML, CSS and JavaScript.</p></div></li>
+          <li class="reveal"><div class="timeline-date mono">NEXT ITERATION</div><div><h3>Software development, grounded in real problems</h3><p>Seeking opportunities to apply technical skills, learn new technologies and contribute to real-world software.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS: filterable domains and clickable taxonomy, never percentage bars -->
+    <section class="section skills-section" id="skills" aria-labelledby="skillsTitle">
+      <div class="shell">
+        <div class="section-heading split-heading">
+          <div><p class="section-code mono">[ 02 — CAPABILITY MAP ]</p><h2 id="skillsTitle">Skills are nodes.<br><span>Connections are the point.</span></h2></div>
+          <p>Select a domain to isolate its nodes in the constellation. Select a skill to inspect how it connects to Chaitra’s work and learning.</p>
+        </div>
+        <div class="domain-tabs" role="group" aria-label="Filter skills by domain" id="domainTabs">
+          <button class="domain-tab active" type="button" data-domain="all" aria-pressed="true">All nodes</button>
+          <button class="domain-tab" type="button" data-domain="languages" aria-pressed="false">Languages</button>
+          <button class="domain-tab" type="button" data-domain="web" aria-pressed="false">Web</button>
+          <button class="domain-tab" type="button" data-domain="data" aria-pressed="false">Databases &amp; tools</button>
+          <button class="domain-tab" type="button" data-domain="ai" aria-pressed="false">AI &amp; ML</button>
+          <button class="domain-tab" type="button" data-domain="core" aria-pressed="false">Core concepts</button>
+        </div>
+        <div class="skill-browser" id="skillBrowser"></div>
+        <div class="learning-band">
+          <span class="mono">ACTIVE LEARNING THREAD</span>
+          <div class="learning-items"><span>React.js</span><i>+</i><span>REST APIs</span><i>+</i><span>Data Structures &amp; Algorithms</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS: asymmetric case-study cards opening native accessible dialogs -->
+    <section class="section shell" id="work" aria-labelledby="workTitle">
+      <div class="section-heading project-heading">
+        <div><p class="section-code mono">[ 03 — SELECTED BUILDS ]</p><h2 id="workTitle">Proof, not promises.</h2></div>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-chip" type="button" data-filter="design" aria-pressed="false">UI/UX</button>
+          <button class="filter-chip" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-chip" type="button" data-filter="ai" aria-pressed="false">AI</button>
+        </div>
+      </div>
+      <p class="filter-feedback mono" id="projectFeedback" aria-live="polite">SHOWING 3 VERIFIED PROJECTS</p>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card project-featured reveal" data-category="design" data-project="skillnest">
+          <button class="project-open" type="button" aria-label="Open SkillNest case study">
+            <div class="project-visual visual-skillnest" aria-hidden="true">
+              <svg viewBox="0 0 800 460">
+                <rect width="800" height="460" fill="none"/>
+                <g class="ui-window"><rect x="54" y="42" width="470" height="370" rx="10"/><path d="M54 90h470"/><circle cx="78" cy="66" r="5"/><circle cx="96" cy="66" r="5"/><rect x="82" y="120" width="120" height="18" class="fill-line"/><rect x="82" y="158" width="414" height="98" class="soft-fill"/><rect x="82" y="278" width="194" height="92" class="soft-fill"/><rect x="292" y="278" width="204" height="92" class="soft-fill"/></g>
+                <g class="ui-window"><rect x="485" y="88" width="260" height="286" rx="12"/><rect x="510" y="118" width="110" height="14" class="fill-line"/><path d="M526 182c36-40 80-40 112 0s76 40 80 0" class="signal-path"/><rect x="510" y="262" width="210" height="68" class="accent-fill" opacity=".9"/></g>
+                <path d="M524 42L650 16l76 42" class="signal-path thin"/>
+              </svg>
+              <span class="visual-tag mono">FIGMA · INTERFACE SYSTEM</span>
+            </div>
+            <div class="project-card-body"><div class="project-kicker mono">01 / UI·UX · LEARNING</div><h3>SkillNest</h3><p>A smart learning platform concept uniting course discovery, an AI doubt assistant and focus-aware learning.</p><div class="project-foot"><span>Figma · UI/UX Design</span><span class="open-cue">Open dossier <b>↗</b></span></div></div>
+          </button>
+        </article>
+
+        <article class="project-card reveal" data-category="web" data-project="commerce">
+          <button class="project-open" type="button" aria-label="Open Amazon-like E-commerce case study">
+            <div class="project-visual visual-commerce" aria-hidden="true">
+              <svg viewBox="0 0 600 460"><path d="M40 76h520M40 380h520"/><rect x="64" y="108" width="126" height="112" rx="6" class="soft-fill"/><rect x="218" y="108" width="126" height="112" rx="6" class="soft-fill"/><rect x="372" y="108" width="126" height="112" rx="6" class="soft-fill"/><path d="M92 164h70M246 164h70M400 164h70" class="bold-line"/><rect x="352" y="272" width="170" height="64" rx="32" class="accent-fill"/><path d="M91 286h196" class="signal-path"/><circle cx="467" cy="72" r="22" class="accent-stroke"/><path d="M467 61v22M456 72h22" class="bold-line"/></svg>
+              <span class="visual-tag mono">DOM · STATE · INTERACTION</span>
+            </div>
+            <div class="project-card-body"><div class="project-kicker mono">02 / FRONTEND · COMMERCE</div><h3>Amazon-like E-commerce</h3><p>An interactive storefront with add, update and remove cart behaviour powered by JavaScript.</p><div class="project-foot"><span>HTML · CSS · JavaScript</span><span class="open-cue">Open dossier <b>↗</b></span></div></div>
+          </button>
+        </article>
+
+        <article class="project-card project-wide reveal" data-category="ai" data-project="tennis">
+          <button class="project-open" type="button" aria-label="Open AI in Sports tennis predictor case study">
+            <div class="project-wide-copy">
+              <div class="project-kicker mono">03 / APPLIED AI · SPORTS</div><h3>AI in Sports:<br>Tennis Match Predictor</h3><p>An exploration of player and match data to predict tennis outcomes—built by working through an existing AI-assisted project workflow.</p>
+              <div class="project-foot"><span>IBM SkillsBuild · AI-assisted workflow</span><span class="open-cue">Open dossier <b>↗</b></span></div>
+            </div>
+            <div class="project-visual visual-tennis" aria-hidden="true">
+              <svg viewBox="0 0 480 400"><circle cx="245" cy="200" r="132" class="orbit"/><circle cx="245" cy="200" r="88" class="orbit"/><path d="M62 290C134 94 338 92 426 272" class="trajectory"/><path d="M92 110c98 12 180 82 294 174" class="trajectory secondary"/><circle cx="92" cy="110" r="12" class="accent-fill"/><circle cx="386" cy="284" r="12" class="accent-fill"/><circle cx="245" cy="200" r="28" class="core"/><path d="M245 48v304M83 200h324" class="crosshair"/></svg>
+              <span class="visual-tag mono">PLAYER DATA → OUTCOME</span>
+            </div>
+          </button>
+        </article>
+      </div>
+      <div class="empty-projects" id="emptyProjects" hidden>No projects match that trace. <button type="button" id="resetProjectFilter" class="text-button">Reset filter</button></div>
+    </section>
+
+    <!-- ACHIEVEMENTS: verified certifications and academic highlight -->
+    <section class="section credentials-section" id="achievements" aria-labelledby="credentialsTitle">
+      <div class="shell">
+        <div class="section-heading split-heading">
+          <div><p class="section-code mono">[ 04 — VERIFIED SIGNALS ]</p><h2 id="credentialsTitle">Learning,<br><span>certified &amp; applied.</span></h2></div>
+          <div class="credential-summary"><strong>08</strong><p>certifications listed across MongoDB, IBM SkillsBuild and Hashgraph—spanning AI, vector search and developer fundamentals.</p></div>
+        </div>
+        <div class="credential-groups">
+          <div class="credential-group reveal"><div class="credential-head mono"><span>MONGODB</span><span>03 SIGNALS</span></div><ul><li><span>Basics for Students</span><i>+</i></li><li><span>AI Data Strategy</span><i>+</i></li><li><span>Vector Search Fundamentals</span><i>+</i></li></ul></div>
+          <div class="credential-group featured-credential reveal"><div class="credential-head mono"><span>IBM SKILLSBUILD</span><span>04 SIGNALS</span></div><ul><li><span>Generative AI</span><i>+</i></li><li><span>AI Literacy</span><i>+</i></li><li><span>Agentic AI</span><i>+</i></li><li><span>AI in Sports – Tennis Match Predictor</span><i>+</i></li></ul></div>
+          <div class="credential-group reveal"><div class="credential-head mono"><span>HASHGRAPH</span><span>01 SIGNAL</span></div><ul><li><span>Hashgraph Developers Course</span><i>+</i></li></ul></div>
+        </div>
+        <p class="credential-note mono">CERTIFICATIONS LISTED ON RÉSUMÉ · ORIGINAL CREDENTIAL LINKS WERE NOT PROVIDED</p>
+      </div>
+    </section>
+
+    <!-- CONTACT: verified contact destinations and honest email-composer form -->
+    <section class="section contact-section shell" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-intro">
+        <p class="section-code mono">[ 05 — OPEN CHANNEL ]</p>
+        <h2 id="contactTitle">Let’s build the<br><span>next connection.</span></h2>
+        <p>Open to conversations about frontend development, software development and opportunities to learn by contributing.</p>
+        <div class="contact-links">
+          <a href="mailto:killiketarc@gmail.com"><span class="mono">EMAIL</span><strong>killiketarc@gmail.com</strong><b>↗</b></a>
+          <a href="https://www.linkedin.com/in/chaitra-killiketar-002642305" target="_blank" rel="noopener"><span class="mono">LINKEDIN</span><strong>Chaitra Killiketar</strong><b>↗</b></a>
+          <a href="https://github.com/chaitra-killiketar" target="_blank" rel="noopener"><span class="mono">GITHUB</span><strong>chaitra-killiketar</strong><b>↗</b></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-top mono"><span>COMPOSE TRANSMISSION</span><span>REPLIES VIA EMAIL</span></div>
+        <label for="senderName">Your name<input id="senderName" name="name" type="text" autocomplete="name" required placeholder="Your full name"></label>
+        <label for="senderEmail">Your email<input id="senderEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label for="message">Message<textarea id="message" name="message" rows="5" required placeholder="Tell me about the role, project or idea…"></textarea></label>
+        <button class="button button-primary submit-button" type="submit">Prepare email <span>↗</span></button>
+        <p class="form-status" id="formStatus" aria-live="polite">Submitting opens your email app with this message addressed to Chaitra.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <a class="footer-name" href="#top">CHAITRA KILLIKETAR<span class="accent-dot">.</span></a>
+    <div class="footer-meta mono"><span>DESIGNED AS A LIVING GRAPH · 2026</span><button class="secret-trigger" id="secretTrigger" type="button" title="Open signal terminal">[ PRESS ~ FOR SIGNAL ]</button><a href="#top">BACK TO ORIGIN ↑</a></div>
+  </footer>
+
+  <!-- Project detail modal: native dialog provides focus containment and Escape support -->
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-top mono"><span id="dialogIndex">DOSSIER // 01</span><button class="dialog-close" id="dialogClose" type="button" aria-label="Close project details">CLOSE ×</button></div>
+    <div class="dialog-scroll">
+      <p class="dialog-kicker mono" id="dialogKicker"></p><h2 id="dialogTitle"></h2><p class="dialog-summary" id="dialogSummary"></p>
+      <div class="dialog-tools" id="dialogTools"></div>
+      <div class="dossier-grid">
+        <section><span class="mono">01 / THE PROBLEM</span><p id="dialogProblem"></p></section>
+        <section><span class="mono">02 / MY SOLUTION</span><p id="dialogSolution"></p></section>
+        <section class="result-section"><span class="mono">03 / THE RESULT</span><p id="dialogResult"></p></section>
+      </div>
+      <div class="dialog-bottom mono"><span>VERIFIED FROM CHAITRA’S RÉSUMÉ</span><a href="#contact" id="dialogContact">Discuss this project ↘</a></div>
+    </div>
+  </dialog>
+
+  <!-- Hidden signal terminal: unlocked by ~, typing "vector", or the footer trigger -->
+  <dialog class="terminal-dialog" id="terminalDialog" aria-labelledby="terminalTitle">
+    <div class="terminal-bar mono"><span id="terminalTitle">SIGNAL_TERMINAL // LATENT NODE</span><button class="dialog-close" id="terminalClose" type="button" aria-label="Close signal terminal">ESC ×</button></div>
+    <div class="terminal-output mono" id="terminalOutput" aria-live="polite"></div>
+    <form class="terminal-input-row" id="terminalForm"><label class="mono" for="terminalInput">chaitra@graph:~$</label><input id="terminalInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type 'help'…"><button type="submit" class="sr-only">Run command</button></form>
+  </dialog>
+  <div class="surprise-toast" id="surpriseToast" role="status" hidden><span class="mono">HIDDEN NODE UNLOCKED</span><strong>You found the latent space.</strong><p>Curiosity is a valid development methodology.</p></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
