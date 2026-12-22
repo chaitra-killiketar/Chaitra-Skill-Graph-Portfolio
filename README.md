@@ -35,7 +35,3 @@ To deliver submissions without requiring a visitor’s email app:
 
 - Press `~` (backtick/tilde key), click the footer signal label, or type `vector` outside form fields.
 - In the terminal, try `help`, `whoami`, `projects`, `theme`, and `unlock`.
-
-## Publishing
-
-In the Kimi website preview card, click **Publish**. Publishing is separate from preview and manually makes the site public with a free `*.ok.kimi.link` URL. A custom subdomain can be set after publishing.
